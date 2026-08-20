@@ -376,6 +376,7 @@ class DrawPieViewModel extends DrawBaseViewModel<PieDataType> {
   }
   initData() {
     let item: SeriesInterface<PieDataType> | null = null, total = 0;
+    this.animateArr.length = 0
     // this.pieData = []
     for (let i = 0; i < this.series.length; i++) {
       item = this.series[i]

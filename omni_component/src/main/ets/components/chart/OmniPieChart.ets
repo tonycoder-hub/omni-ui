@@ -51,6 +51,7 @@ export struct OmniPieChart {
   @BuilderParam customTooltip: (tooltipInfo: InterfaceObj) => void = globalBuilder
 
   onCountUpdated(): void {
+    this.renderType = 'update'
     this.chartOption = this.options.options
     if (this.chartOption.title) {
       this.titleOption = assign(this.titleOption, this.chartOption.title)
